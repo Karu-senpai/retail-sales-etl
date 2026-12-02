@@ -17,5 +17,7 @@ def ingest_file(file_path):
 
     return df
 
-csv1 = ingest_file('data/01_raw_staging/CSV/Sample - Superstore_[csv-1].xls')
+#csv1 = ingest_file('data/01_raw_staging/CSV/Sample - Superstore_[csv-1].xls')
 #print(csv1.head())
+
+
